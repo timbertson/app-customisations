@@ -47,7 +47,7 @@ in {
 				# linux + maximal
 				jsonnet
 				nixGL.nixGLIntel
-				# nixGL.auto.nixGLDefault
+				nixGL.auto.nixGLDefault
 				nixGL.auto.nixGLNvidia
 				# ocaml
 				mp3gain

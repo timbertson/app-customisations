@@ -118,8 +118,8 @@ if begin isatty stderr; and not test -f ~/.config/status-check/IGNORE_THIS_MACHI
 	status-check --desc "borgmatic backup" --max-age "5 days" ~/.cache/borgmatic/backup
 end
 
-set -x CONDUIT_TLS native # https://github.com/ocaml/opam-publish/issues/58
-set -x PASSE_SERVER https://passe.gfxmonk.net/
+#set -x CONDUIT_TLS native # https://github.com/ocaml/opam-publish/issues/58
+#set -x PASSE_SERVER https://passe.gfxmonk.net/
 
 if begin set -q TERM_PROGRAM ; and test $TERM_PROGRAM = 'iTerm.app'; end
 	set iterm_dir_color_exe (which iterm-dir-color)
