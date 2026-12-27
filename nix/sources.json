@@ -78,10 +78,10 @@
         "homepage": "https://nix-community.github.io/home-manager/",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "789a35fbdeb3c46b260096daa0b321c11be527ea",
-        "sha256": "016mfawc382gz0p43ff6msn1zq11npp59b5rkvr1jgmv5ghhdwzk",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
+        "sha256": "1phnx2s09szci31l5nj7cw91cxpvvxhijvpwhkrsvkizqki9dkn8",
         "type": "tarball",
-        "url": "https://github.com/nix-community/home-manager/archive/789a35fbdeb3c46b260096daa0b321c11be527ea.tar.gz",
+        "url": "https://github.com/nix-community/home-manager/archive/b6cc56a63aff4bbf35f9b147820d3ff55a4acdce.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "my-borg": {
@@ -138,10 +138,10 @@
         "homepage": null,
         "owner": "guibou",
         "repo": "nixGL",
-        "rev": "b6105297e6f0cd041670c3e8628394d4ee247ed5",
-        "sha256": "1zv3bshk0l4hfh1s7s3jzwjxl0nqqcvc4a3kydd3d4lgh7651d3x",
+        "rev": "4306ae1d15adf3d386f1462b330d4f2648404711",
+        "sha256": "0fnfm6806bn0rladf2g4hckmmprgi83wsbn8zvvbn33b26cbfvkk",
         "type": "tarball",
-        "url": "https://github.com/guibou/nixGL/archive/b6105297e6f0cd041670c3e8628394d4ee247ed5.tar.gz",
+        "url": "https://github.com/guibou/nixGL/archive/4306ae1d15adf3d386f1462b330d4f2648404711.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "opam2nix": {
@@ -222,10 +222,10 @@
         "homepage": "https://discord.gg/H5MNcFW63r",
         "owner": "yt-dlp",
         "repo": "yt-dlp",
-        "rev": "acf8ab7a6e3024325f62426e35a17f365c4d5d54",
-        "sha256": "10hprlagx9rns1a4x333nrp4iiwbwpdpzrzqxwr6j2gsxj9lbjsj",
+        "rev": "526601c4a3910b18638c9def33cb677dfa901317",
+        "sha256": "16sbjshmcqvi7hi1dl1sybgxw0gihnll0hm64f146ydf8vlqgy1x",
         "type": "tarball",
-        "url": "https://github.com/yt-dlp/yt-dlp/archive/acf8ab7a6e3024325f62426e35a17f365c4d5d54.tar.gz",
+        "url": "https://github.com/yt-dlp/yt-dlp/archive/526601c4a3910b18638c9def33cb677dfa901317.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "zendesk-nix": {

@@ -42,7 +42,7 @@ let
 	my-borg = callPackage nivSources.my-borg {};
 	
 	yt-dlp = super.yt-dlp.overrideAttrs (o: {
-		version = "dev";
+		version = "1.-0unstable-1970-01-01";
 		src = nivSources.yt-dlp;
 		# patches = []; # upstream patches are based on an old version
 		# postInstall = ""; # skip insallShellCompletion
