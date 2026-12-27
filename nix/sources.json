@@ -231,7 +231,7 @@
     "zendesk-nix": {
         "branch": "main",
         "repo": "git@github.com:zendesk/zendesk-nix",
-        "rev": "08196ef780a5fbe8c1d3a704cf4576f6455b8895",
+        "rev": "656a61e7c9df3f6c801a9250a9a4bdc00337fd67",
         "type": "git"
     }
 }

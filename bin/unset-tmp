@@ -1,0 +1,4 @@
+unset TMP
+unset TEMP
+unset TMPDIR
+unset TEMPDIR

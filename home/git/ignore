@@ -16,3 +16,7 @@ metals.sbt
 /nix/local
 .idea/
 .mypy_cache/
+
+**/.claude/settings.local.json
+
+**/.claude/.cc-writes/

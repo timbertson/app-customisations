@@ -37,6 +37,7 @@ in
 		jq
 		yaml2json
 		pstree
+		maccy
 	]) ++ zendesk.all;
 
 	inherit zendesk;
